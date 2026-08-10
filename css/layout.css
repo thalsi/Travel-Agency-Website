@@ -1,0 +1,661 @@
+
+/* =========================================================
+   LAYOUT.CSS
+   Global Page Structure & Layout
+   ========================================================= */
+
+
+/* =========================================================
+   1. CONTAINER
+   ========================================================= */
+
+.container {
+    width: min(
+        100% - (var(--page-padding) * 2),
+        var(--container-width)
+    );
+
+    margin-inline: auto;
+}
+
+
+/* Optional container sizes */
+
+.container-sm {
+    width: min(
+        100% - (var(--page-padding) * 2),
+        var(--container-width-sm)
+    );
+
+    margin-inline: auto;
+}
+
+
+.container-md {
+    width: min(
+        100% - (var(--page-padding) * 2),
+        var(--container-width-md)
+    );
+
+    margin-inline: auto;
+}
+
+
+.container-lg {
+    width: min(
+        100% - (var(--page-padding) * 2),
+        var(--container-width-lg)
+    );
+
+    margin-inline: auto;
+}
+
+
+.container-xl {
+    width: min(
+        100% - (var(--page-padding) * 2),
+        var(--container-width-xl)
+    );
+
+    margin-inline: auto;
+}
+
+
+/* =========================================================
+   2. SECTION
+   ========================================================= */
+
+.section {
+    padding-block: var(--space-2xl);
+}
+
+
+/* Section variations */
+
+.section-sm {
+    padding-block: var(--space-xl);
+}
+
+
+.section-lg {
+    padding-block: var(--space-32);
+}
+
+
+.section-light {
+    background-color: var(--color-background-light);
+}
+
+
+.section-dark {
+    background-color: var(--color-background-dark);
+}
+
+
+/* =========================================================
+   3. SECTION HEADER
+   ========================================================= */
+
+.section-header {
+    max-width: var(--content-width-md);
+
+    margin-bottom: var(--space-xl);
+}
+
+
+.section-header-center {
+    margin-inline: auto;
+
+    text-align: center;
+}
+
+
+.section-header-sm {
+    max-width: var(--content-width-sm);
+}
+
+
+.section-header-lg {
+    max-width: var(--content-width-lg);
+}
+
+
+/* =========================================================
+   4. STACK
+   Vertical spacing between elements
+   ========================================================= */
+
+.stack {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: var(--space-md);
+}
+
+
+.stack-xs {
+    gap: var(--space-xs);
+}
+
+
+.stack-sm {
+    gap: var(--space-sm);
+}
+
+
+.stack-lg {
+    gap: var(--space-lg);
+}
+
+
+.stack-xl {
+    gap: var(--space-xl);
+}
+
+
+/* =========================================================
+   5. ROW
+   Horizontal layout
+   ========================================================= */
+
+.row {
+    display: flex;
+
+    align-items: center;
+
+    gap: var(--space-md);
+}
+
+
+.row-between {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: var(--space-md);
+}
+
+
+.row-start {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: var(--space-md);
+}
+
+
+.row-end {
+    display: flex;
+
+    align-items: flex-end;
+
+    gap: var(--space-md);
+}
+
+
+/* =========================================================
+   6. FLEX UTILITIES
+   ========================================================= */
+
+.flex {
+    display: flex;
+}
+
+
+.flex-column {
+    flex-direction: column;
+}
+
+
+.flex-wrap {
+    flex-wrap: wrap;
+}
+
+
+.items-start {
+    align-items: flex-start;
+}
+
+
+.items-center {
+    align-items: center;
+}
+
+
+.items-end {
+    align-items: flex-end;
+}
+
+
+.justify-start {
+    justify-content: flex-start;
+}
+
+
+.justify-center {
+    justify-content: center;
+}
+
+
+.justify-end {
+    justify-content: flex-end;
+}
+
+
+.justify-between {
+    justify-content: space-between;
+}
+
+
+.justify-around {
+    justify-content: space-around;
+}
+
+
+/* =========================================================
+   7. GRID
+   ========================================================= */
+
+.grid {
+    display: grid;
+}
+
+
+/* Two columns */
+
+.grid-2 {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: var(--space-lg);
+}
+
+
+/* Three columns */
+
+.grid-3 {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: var(--space-lg);
+}
+
+
+/* Four columns */
+
+.grid-4 {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: var(--space-lg);
+}
+
+
+/* Auto responsive grid */
+
+.grid-auto {
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fit,
+            minmax(250px, 1fr)
+        );
+
+    gap: var(--space-lg);
+}
+
+
+/* =========================================================
+   8. ABOUT LAYOUT
+   ========================================================= */
+
+.about-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: var(--space-xl);
+}
+
+
+.about-grid-reverse {
+    direction: rtl;
+}
+
+
+.about-grid-reverse > * {
+    direction: ltr;
+}
+
+
+/* =========================================================
+   9. SERVICES / CARD GRID
+   ========================================================= */
+
+.card-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: var(--space-lg);
+}
+
+
+/* =========================================================
+   10. HERO LAYOUT
+   ========================================================= */
+
+.hero {
+    min-height:
+        calc(
+            100vh - var(--header-height)
+        );
+
+    display: flex;
+
+    align-items: center;
+}
+
+
+.hero-content {
+    width: 100%;
+}
+
+
+.hero-grid {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.1fr)
+        minmax(0, 0.9fr);
+
+    align-items: center;
+
+    gap: var(--space-2xl);
+}
+
+
+.hero-text {
+    max-width: var(--content-width-lg);
+}
+
+
+.hero-media {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* =========================================================
+   11. CTA LAYOUT
+   ========================================================= */
+
+.cta-content {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: var(--space-lg);
+}
+
+
+/* =========================================================
+   12. TWO COLUMN LAYOUT
+   ========================================================= */
+
+.two-column {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 1fr);
+
+    gap: var(--space-xl);
+}
+
+
+.two-column-wide {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.5fr)
+        minmax(0, 1fr);
+
+    gap: var(--space-xl);
+}
+
+
+/* =========================================================
+   13. SIDEBAR LAYOUT
+   ========================================================= */
+
+.sidebar-layout {
+    display: grid;
+
+    grid-template-columns:
+        280px minmax(0, 1fr);
+
+    gap: var(--space-xl);
+
+    align-items: start;
+}
+
+
+/* =========================================================
+   14. FOOTER
+   ========================================================= */
+
+.footer-grid {
+    display: grid;
+
+    grid-template-columns:
+        2fr 1fr 1fr;
+
+    gap: var(--space-xl);
+}
+
+
+.footer-bottom {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: var(--space-md);
+}
+
+
+/* =========================================================
+   15. HEADER LAYOUT
+   ========================================================= */
+
+.header-inner {
+    min-height: var(--header-height);
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: var(--space-lg);
+}
+
+
+/* Navigation */
+
+.nav-list {
+    display: flex;
+
+    align-items: center;
+
+    gap: var(--space-lg);
+}
+
+
+/* =========================================================
+   16. CONTENT WIDTH
+   ========================================================= */
+
+.content-narrow {
+    max-width: var(--content-width-sm);
+}
+
+
+.content-medium {
+    max-width: var(--content-width-md);
+}
+
+
+.content-wide {
+    max-width: var(--content-width-lg);
+}
+
+
+/* =========================================================
+   17. CENTER CONTENT
+   ========================================================= */
+
+.center {
+    margin-inline: auto;
+}
+
+
+.text-center {
+    text-align: center;
+}
+
+
+/* =========================================================
+   18. RESPONSIVE
+   ========================================================= */
+
+
+/* -------------------------
+   Tablet
+   ------------------------- */
+
+@media (max-width: 1024px) {
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .sidebar-layout {
+        grid-template-columns: 1fr;
+    }
+
+
+    .grid-4 {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+
+    .card-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+
+    .footer-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* -------------------------
+   Mobile
+   ------------------------- */
+
+@media (max-width: 768px) {
+
+    .section {
+        padding-block: var(--space-xl);
+    }
+
+
+    .section-lg {
+        padding-block: var(--space-2xl);
+    }
+
+
+    .grid-2,
+    .grid-3,
+    .grid-4,
+    .about-grid,
+    .two-column,
+    .two-column-wide,
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .cta-content {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .footer-bottom {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+
+    .row-between {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+}
+
+
+/* -------------------------
+   Small Mobile
+   ------------------------- */
+
+@media (max-width: 480px) {
+
+    .container,
+    .container-sm,
+    .container-md,
+    .container-lg,
+    .container-xl {
+        width: min(
+            100% - 24px,
+            var(--container-width)
+        );
+    }
+
+
+    .grid-auto {
+        grid-template-columns: 1fr;
+    }
+
+}
