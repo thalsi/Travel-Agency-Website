@@ -1,0 +1,122 @@
+/* ==========================
+# Reset
+*/
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+}
+
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* ==========================
+# variables
+*/
+
+:root {
+    /* Colors */
+    --color-primary-50: #fff5ee;
+    --color-primary-100: #ffeadc;
+    --color-primary-200: #ffd8bd;
+    --color-primary-300: #ffc390;
+    --color-primary-400: #ffb15b;
+    --color-primary-500: #f59e0b;
+    --color-primary-600: #c27c07;
+    --color-primary-700: #8f5a03;
+    --color-primary-800: #623c01;
+    --color-primary-900: #351f00;
+    --color-primary-950: #221200;
+
+    --color-secondary-50: #d6fff7;
+    --color-secondary-100: #8cffed;
+    --color-secondary-200: #1ef4dc;
+    --color-secondary-300: #1bdec9;
+    --color-secondary-400: #17ccb8;
+    --color-secondary-500: #14b8a6;
+    --color-secondary-600: #0d9183;
+    --color-secondary-700: #076a5f;
+    --color-secondary-800: #034841;
+    --color-secondary-900: #012722;
+    --color-secondary-950: #001916;
+
+    --color-gray-50: #f0f1f3;
+    --color-gray-100: #e0e2e7;
+    --color-gray-200: #bfc4cd;
+    --color-gray-300: #a2a9b7;
+    --color-gray-400: #838c9d;
+    --color-gray-500: #6b7280;
+    --color-gray-600: #545a65;
+    --color-gray-700: #40454e;
+    --color-gray-800: #2b2e35;
+    --color-gray-900: #191c20;
+    --color-gray-950: #0f1114;
+
+
+
+    /* Typography */
+    --font-family: "Poppins", sans-serif;
+
+    --font-size-sm: 0.875rem;
+    --font-size-base: 1rem;
+    --font-size-lg: 1.125rem;
+
+    --font-size-h1: clamp(2.25rem, 5vw, 4rem);
+    --font-size-h2: clamp(1.875rem, 4vw, 3rem);
+    --font-size-h3: 1.5rem;
+
+    /* Spacing */
+    --space-xs: 0.5rem;
+    --space-sm: 0.75rem;
+    --space-md: 1rem;
+    --space-lg: 1.5rem;
+    --space-xl: 2rem;
+    --space-2xl: 4rem;
+    --space-3xl: 6rem;
+
+    /* Layout */
+    --container-width: 1200px;
+
+     /* Border Radius */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+
+}
+
+/* ==========================
+# Layout
+*/
+.container{
+    width: min(100% - 32px, var(--container-width));
+    margin-inline: auto;
+}
+
+.header{
+    border-bottom: 1px solid var(--color-gray-200);
+}
+
+.header .container{
+    min-height: 72px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+/* ==========================
+# Golbal Style
+*/
+
+html {
+    font-family: var(--font-family);
+}
