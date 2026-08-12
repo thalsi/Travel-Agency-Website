@@ -18,6 +18,23 @@ a {
     text-decoration: none;
 }
 
+ul,
+ol,
+li{
+ margin: 0;
+ padding: 0;
+ list-style: none;
+}
+
+/* ---------------------------------------------------------
+   14. Focus
+   --------------------------------------------------------- */
+
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
 /* ==========================
 # variables
 */
@@ -83,7 +100,7 @@ a {
     --space-3xl: 6rem;
 
     /* Layout */
-    --container-width: 1200px;
+    --container-width: 1440px;
 
      /* Border Radius */
     --radius-sm: 4px;
@@ -101,7 +118,7 @@ a {
 }
 
 .header{
-    border-bottom: 1px solid var(--color-gray-200);
+    /* border-bottom: 1px solid var(--color-gray-200); */
 }
 
 .header .container{
@@ -113,10 +130,144 @@ a {
     gap: 2rem;
 }
 
+.navigation ul {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xl);
+}
+
+
+/* Hero */
+.hero-content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 48px;
+}
+
+.hero-text,
+.hero-actions{
+    flex: 1;
+}
+
+.hero-actions{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+/* ==========================
+# components
+*/
+
+/* logo */
+.logo img{
+    width: 150px;
+    height: auto;
+}
+
+/* Navigation Links */
+.navigation a {
+    font-size: var(--font-size-base);
+    font-weight: 500;
+
+    transition: color 0.2s ease;
+}
+
+.navigation a:hover,
+.navigation a.active {
+    color: var(--color-secondary-500);
+}
+
+/* Button */
+.btn{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    
+    padding: 0.75rem 1.5rem;
+    font-size: 600;
+
+    border-radius: var(--radius-md);
+
+    transition:
+        background-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn-primary {
+    background-color: var(--color-primary-500);
+    color: var(--color-primary-50);
+}
+
+.btn-primary:hover{
+    background-color: var(--color-primary-700);
+}
+
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--color-primary-500);
+    border: 1px solid var(--color-primary-500);
+}
+
+.btn-secondary:hover{
+    background-color: var(--color-primary-100);
+    color: var(--color-primary-700);
+    border: 1px solid var(--color-primary-700);
+}
+
 /* ==========================
 # Golbal Style
 */
 
 html {
     font-family: var(--font-family);
+}
+
+.hero{
+    background-color: var(--color-secondary-50);
+    padding-block: 80px;
+
+}
+
+.hero-text h1 {
+    font-size: var(--font-size-h1);
+    line-height: 1.2;
+}
+
+.hero-text h1 span {
+    color: var(--color-secondary-500);
+}
+
+.hero-text p {
+    font-size: var(--font-size-lg);
+    margin-top: 16px;
+    max-width: 550px;
+}
+
+.hero-actions {
+    margin-top: 24px;
+}
+
+.hero-image img{
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.hero-text {
+    position: relative;
+}
+
+.hero-airplane {
+    position: absolute;
+    top: -40px;
+    left: 240px;
+
+    pointer-events: none;
 }
