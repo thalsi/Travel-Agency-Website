@@ -26,13 +26,22 @@ li{
  list-style: none;
 }
 
+
 /* ---------------------------------------------------------
-   14. Focus
+   9. Images & Media
    --------------------------------------------------------- */
 
-:focus-visible {
-  outline: 2px solid currentColor;
-  outline-offset: 2px;
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+img {
+  height: auto;
 }
 
 /* ---------------------------------------------------------
@@ -55,6 +64,14 @@ button {
   cursor: pointer;
 }
 
+/* ---------------------------------------------------------
+   14. Focus
+   --------------------------------------------------------- */
+
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
 
 /* ==========================
 # variables
@@ -184,6 +201,12 @@ button {
     gap: 16px;
 }
 
+/* Popular Destinations */
+.destination-grid{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+}
+
 
 /* ==========================
 # components
@@ -301,6 +324,8 @@ html {
     pointer-events: none;
 }
 
+/* Booking */
+
 .booking-section {
     padding-bottom: 64px;
     background-color: var(--color-secondary-50);
@@ -334,4 +359,78 @@ html {
 
 .booking-field input:focus{
     outline: 2px solid var(--color-secondary-300);
+}
+
+/* popular-destinations */
+
+.popular-destinations{
+    padding-block: 80px;
+}
+
+.section-heading{
+    text-align: center;
+    padding-bottom: 40px;
+}
+
+.section-heading h2{
+    font-size: var(--font-size-h2);
+}
+
+.section-heading p {
+    margin-top: 8px;
+}
+
+.destination-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.destination-card::after{
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        transparent 50%,
+        var(--color-secondary-950) 100%
+    );
+
+} 
+
+.destination-card img{
+    display: block;
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+}
+
+.destination-content {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+
+    padding: 24px 16px 16px;
+    text-align: center;
+    color: var(--color-gray-50);
+    z-index: 2;
+}
+
+.destination-content h3{
+    font-size: var(--font-size-h3);
+    padding-bottom: 16px;
+    letter-spacing: 1px;
+}
+
+.destination-card:hover{
+
+}
+
+.destination-details {
+    padding-block: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    font-size: var(--font-size-sm);
 }
