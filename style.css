@@ -34,8 +34,7 @@ li{
 img,
 picture,
 video,
-canvas,
-svg {
+canvas {
   display: block;
   max-width: 100%;
 }
@@ -236,6 +235,7 @@ button {
     display: inline-flex;
     align-items: center;
     justify-content: center;
+    gap: 4px;
     
     padding: 0.75rem 1.5rem;
     font-size: 600;
@@ -258,6 +258,14 @@ button {
 
 .btn-primary:hover{
     background-color: var(--color-primary-700);
+}
+
+.btn-ghost {
+    color: var(--color-primary-500);
+}
+
+.btn-ghost:hover{
+    color: var(--color-primary-300);
 }
 
 
@@ -392,10 +400,26 @@ html {
 
     background: linear-gradient(
         transparent 50%,
-        var(--color-secondary-950) 100%
+        var(--color-secondary-950) 80%
     );
 
+    transition: background 0.5s ease;
 } 
+
+.destination-card:hover::after{
+   background: linear-gradient(
+        transparent 30%,
+        var(--color-secondary-950) 60%
+    );
+}
+
+.destination-card:hover .destination-content{
+    top: 40%;
+}
+
+.destination-card:hover .destination-details{
+    opacity: 1;
+}
 
 .destination-card img{
     display: block;
@@ -406,6 +430,7 @@ html {
 
 .destination-content {
     position: absolute;
+    top: 75%;
     right: 0;
     bottom: 0;
     left: 0;
@@ -414,6 +439,8 @@ html {
     text-align: center;
     color: var(--color-gray-50);
     z-index: 2;
+
+    transition: top 0.4s ease;
 }
 
 .destination-content h3{
@@ -422,15 +449,52 @@ html {
     letter-spacing: 1px;
 }
 
-.destination-card:hover{
-
-}
-
 .destination-details {
+    opacity: 0;
     padding-block: 16px;
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
-    gap: 30px;
+    gap: 10px;
+    font-size: var(--font-size-base);
+    color: var(--color-secondary-100);
+
+    transition: opacity 0.4s ease;
+}
+
+.destination-details svg{
+   width: 24px; 
+   height: 24px; 
+}
+
+.destination-features {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.feature-item {
+    display: inline-flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.destination-price .price-label{
     font-size: var(--font-size-sm);
+}
+
+.destination-price{
+    display: inline-flex;
+    flex-direction: column;
+    gap: 2px;
+    align-items: end;
+}
+
+.destination-price .price{
+    display: inline-flex;
+    justify-content: center;
+}
+
+.destination-price .price span{
+    font-size: var(--font-size-lg);
+    font-weight: 600;
 }
