@@ -562,6 +562,21 @@ html {
     overflow: hidden;
 }
 
+.tour-card:hover {
+    box-shadow: rgba(6, 24, 44, 0.4) 0px 0px 0px 2px, rgba(6, 24, 44, 0.65) 0px 4px 6px -1px, rgba(255, 255, 255, 0.08) 0px 1px 0px inset;
+}
+
+.tour-card:hover .tour-card-package-detials{
+    display: block;
+}
+
+.tour-card:hover .tour-card-content{
+    background: linear-gradient(
+        var(--color-secondary-500) 0%,
+        var(--color-secondary-950) 100%
+    );   
+}
+
 .tour-card img{
     display: block;
     width: 100%;
@@ -575,7 +590,7 @@ html {
     bottom: 0;
     left: 0;
 
-    padding: 40px 20px 20px;
+    padding: 20px 20px 20px;
 
     text-align: center;
     color: var(--color-secondary-50);
@@ -585,7 +600,7 @@ html {
         var(--color-secondary-950) 100%
     );
 
-    transition: background 0.5s ease;
+    transition: all 1s ease;
 }
 
 .tour-card-content h3{
@@ -599,7 +614,7 @@ html {
 .tour-card-content h3::after{
     content: "";
     display: block;
-    width: ;
+    
     border-bottom: 1px solid var(--color-secondary-50);
     border-radius: 4px;
     margin-block: 4px;
@@ -610,10 +625,18 @@ html {
     font-size: var(--font-size-h2);
     letter-spacing: 2px;
 }
-.tour-card-content p{
+
+.tour-card-content > p {
     font-size: var(--font-size-base);
     font-weight: 600;
     letter-spacing: 2px;
+    padding-bottom: 24px;
+}
+
+.tour-card-package-detials{
+    display: none;
+    
+    transition: display 1s ease;
 }
 
 .tour-grid{
