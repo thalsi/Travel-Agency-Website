@@ -399,6 +399,8 @@ html {
 .section-heading{
     text-align: center;
     padding-bottom: 40px;
+    
+    color: var(--color-secondary-950);
 }
 
 .section-heading h2{
@@ -533,6 +535,7 @@ html {
     text-align: center;
     margin-inline: auto;
     max-width:fit-content;
+    color: var(--color-secondary-950);
  }
 
  .best-tour-packages .section-header h3 {
@@ -643,4 +646,111 @@ html {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 24px;
+}
+
+
+/* Why Choose Us */
+.why-choose-us{
+    padding-block: 80px;
+}
+
+.why-choose-us .section-header{
+    max-width: fit-content;
+    margin: auto;
+    text-align: center;
+    padding-bottom: 60px;
+    color: var(--color-secondary-950);
+}
+
+.why-choose-us .section-header h2{
+    font-size: var(--font-size-h2);
+}
+
+.why-choose-us .section-header h3{
+    font-size: var(--font-size-h3);
+}
+
+.why-choose-us .section-header p{
+    font-size: var(--font-size-base);
+}
+
+.why-choose-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    row-gap: 80px;
+    justify-items: center;
+    align-items: center;
+}
+
+.why-choose-card{
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    place-items: center;
+
+    text-align: center;
+    gap: 24px;
+
+    box-shadow: rgba(0, 0, 0, 0.02) 0px 1px 3px 0px, rgba(27, 31, 35, 0.15) 0px 0px 0px 1px;
+    background: radial-gradient(circle,rgba(20, 184, 166, 1) 0%, rgba(0, 25, 22, 1) 100%);
+    border: 6px solid white;
+    padding: 16px;
+    width: 300px;
+    height: 350px;
+    border-radius: 6px;
+    color: #ffff;
+    
+}
+
+.why-choose-card img{
+    width: 68px;
+    height: 68px;
+    border-radius: 50%;
+    background-color: white;
+    padding: 8px;
+    box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+}
+
+.why-choose-card h3{
+    font-size: var(--font-size-h3);
+}
+
+.why-choose-card p{
+    font-size: var(--font-size-base);
+}
+
+.why-choose-card::after{
+    content: "";
+    position: absolute;
+    bottom: -22px;
+    left: -22px;
+    right: -22px;
+    height: 50%;
+    
+    background: linear-gradient(
+        to top,
+        var(--color-secondary-950),
+        var(--color-secondary-500)
+    );
+
+    z-index: -1;
+    border-radius: 0px 0px 8px 8px;
+}
+
+.why-choose-card::before{
+    content: "";
+    position: absolute;
+    inset: -12px;
+
+    background: linear-gradient(
+        to top,
+        var(--color-secondary-950),
+        var(--color-secondary-500)
+    );
+
+    z-index: -2;
+    border-radius: inherit;
 }
