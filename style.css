@@ -754,3 +754,124 @@ html {
     z-index: -2;
     border-radius: inherit;
 }
+
+/* featured-tours */
+
+.featured-tours{
+    grid-template-columns: repeat(3, 1fr) !important;
+    /* margin-inline: 2%; */
+    gap: 24px;
+}
+
+/* limited-offers */
+
+.limited-offers{
+    padding-block: 80px;
+}
+
+.limited-offers .section-header{
+    margin: auto;
+    text-align: center;
+}
+
+.limited-offers .section-header h3{
+    text-transform: uppercase;
+    font-size: var(--font-size-h3);
+}
+
+.limited-offers .section-header h2{
+    text-transform: uppercase;
+    font-size: var(--font-size-h2);
+}
+
+.limited-offers .section-header p{
+    text-transform: uppercase;
+    font-size: var(--font-size-base);
+}
+
+.limited-offers-grid{
+    gap: 0;
+    grid-template-columns: none;
+    padding-top: 40px;
+
+}
+
+.limited-offers .limited-offers-grid .tour-card h3{
+    letter-spacing: 40px !important;
+}
+
+.limited-offers .limited-offers-grid .tour-card h3 + p{
+    letter-spacing: 20px !important;
+}
+
+/* Footer */
+
+.footer {
+    padding-top: 80px;
+    background-color: var(--color-secondary-950);
+    color: var(--color-secondary-50);
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    gap: 50px;
+    padding-bottom: 50px;
+} 
+
+.footer-grid img{
+    width: 150px;
+    margin-bottom: 20px;
+}
+
+.footer-brand p {
+    max-width: 350px;
+    line-height: 1.7;
+    color: var(--color-secondary-300);
+}
+
+.footer-brand .footer-social{
+    padding-top: 24px;
+    display: inline-flex;
+    gap: 16px;
+}
+
+.footer h3 {
+    margin-bottom: 20px;
+    font-size: var(--font-size-lg);
+    color: var(--color-secondary-50);
+}
+
+.footer-links ul {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-social img{
+    width: 24px;
+    height: 24px;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 25px 0;
+    border-top: 1px solid var(--color-secondary-700);
+}
+
+.footer-bottom p {
+    color: var(--color-secondary-400);
+    font-size: var(--font-size-sm);
+}
+
+.footer-bottom a {
+    color: var(--color-secondary-300);
+    transition: color 0.2s ease;
+}
+
+.footer-bottom a:hover {
+    color: var(--color-primary);
+}
