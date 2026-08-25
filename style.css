@@ -875,3 +875,136 @@ html {
 .footer-bottom a:hover {
     color: var(--color-primary);
 }
+.mobile-menu-button{
+    display: none;
+    width: 42px;
+    height: 42px;
+
+    border: 0;
+    background: transparent;
+
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+}
+
+.mobile-menu-button i{
+    width: 26px;
+    height: 26px;
+}
+
+.mobile-menu{
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .mobile-menu-button{
+        display: block;        
+    }
+
+    .mobile-menu-btn {
+        display: flex;
+    }
+
+    .header .navigation{
+        display: none;
+    }
+
+    .header .navigation + .btn{
+        display: none;
+    }
+
+    .mobile-menu {
+        display: none;
+
+        padding: 20px 16px 30px;
+
+        background: #ffff;
+
+        border-top: 1px solid #eee;
+    }
+
+    .mobile-menu.active {
+        display: block;
+    }
+
+     /* Mobile links */
+
+    .mobile-menu ul {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .mobile-menu li {
+        border-bottom: 1px solid #eee;
+    }
+
+    .mobile-menu a {
+        display: block;
+
+        padding: 15px 0;
+
+        font-size: 16px;
+        font-weight: 500;
+    }
+
+    .mobile-menu a.active {
+        color: var(--color-primary);
+    }
+
+
+    /* Mobile Book button */
+
+    .mobile-menu > .btn {
+        width: 100%;
+        margin-top: 20px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .hero-content{
+        flex-direction: column-reverse;
+    }
+
+    .hero-airplane{
+        left: 150px;
+        width: 140px;
+    }
+
+    .booking-form{
+        max-width:100%;
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .popular-destinations .destination-grid{
+        grid-template-columns: none;
+        grid-template-rows: repeat(5, 1fr);
+    }
+
+    .best-tour-packages .tour-grid{
+        grid-template-columns: none;
+    }
+
+    .why-choose-grid{
+        grid-template-columns: none;
+    }
+
+    .featured-tours{
+        grid-template-columns:none !important;
+        grid-template-rows: repeat(3, 1fr) !important;
+    }
+
+    .footer-grid{
+        grid-template-columns: none;
+        grid-template-rows: 0.5fr 1fr 0.8fr 0.3fr;
+    }
+}
+
+@media (max-width: 480px) {
+    
+}
